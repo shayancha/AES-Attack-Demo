@@ -1,0 +1,20 @@
+{
+  "primetime_search": {
+    "wall_s_mean": 0.07994876,
+    "wall_s_median": 0.019933,
+    "cand_probes_mean": 424619.76,
+    "builds": 25,
+    "always_minimal_16": true
+  },
+  "cacheblitz_search": {
+    "run": "2026-07-10/real_hardware_16_addrs",
+    "wall_s": 97137.0,
+    "wall_h": 26.9825,
+    "train_env_steps": 233000,
+    "total_env_interactions": 573874,
+    "epochs": 233,
+    "final_return": 0.7553,
+    "note": "range across real-hw runs 1.8-72.7 h, 21k-782k train steps"
+  },
+  "wallclock_ratio": 1214990.7015443393
+}

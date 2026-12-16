@@ -1,0 +1,417 @@
+{
+  "n_seeds": 16,
+  "curve": [
+    {
+      "method": "cacheblitz",
+      "prefix_len": 2,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0105,
+      "evr_lo": 0.0065,
+      "evr_hi": 0.01475,
+      "pooled_evr": 0.0105
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 4,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0085,
+      "evr_lo": 0.005,
+      "evr_hi": 0.01225,
+      "pooled_evr": 0.0085
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 6,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.012,
+      "evr_lo": 0.00775,
+      "evr_hi": 0.017,
+      "pooled_evr": 0.012
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 8,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.012750000000000001,
+      "evr_lo": 0.008,
+      "evr_hi": 0.017750000000000002,
+      "pooled_evr": 0.01275
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 10,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.015,
+      "evr_lo": 0.01075,
+      "evr_hi": 0.019750000000000004,
+      "pooled_evr": 0.015
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 12,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.021750000000000002,
+      "evr_lo": 0.014750000000000001,
+      "evr_hi": 0.02975000000000001,
+      "pooled_evr": 0.02175
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 14,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0515,
+      "evr_lo": 0.035750000000000004,
+      "evr_hi": 0.07375000000000001,
+      "pooled_evr": 0.0515
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 16,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.13525,
+      "evr_lo": 0.09325000000000001,
+      "evr_hi": 0.18575,
+      "pooled_evr": 0.13525
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 18,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.8392499999999999,
+      "evr_lo": 0.8102499999999999,
+      "evr_hi": 0.8702500000000001,
+      "pooled_evr": 0.83925
+    },
+    {
+      "method": "cacheblitz",
+      "prefix_len": 20,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.83575,
+      "evr_lo": 0.80975,
+      "evr_hi": 0.8625,
+      "pooled_evr": 0.83575
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 2,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.00975,
+      "evr_lo": 0.005750000000000001,
+      "evr_hi": 0.0145,
+      "pooled_evr": 0.00975
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 4,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0105,
+      "evr_lo": 0.006500000000000001,
+      "evr_hi": 0.015000000000000003,
+      "pooled_evr": 0.0105
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 6,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.009000000000000001,
+      "evr_lo": 0.005,
+      "evr_hi": 0.013250000000000001,
+      "pooled_evr": 0.009
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 8,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.013000000000000001,
+      "evr_lo": 0.007750000000000001,
+      "evr_hi": 0.018500000000000003,
+      "pooled_evr": 0.013
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 10,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0135,
+      "evr_lo": 0.009250000000000001,
+      "evr_hi": 0.017750000000000005,
+      "pooled_evr": 0.0135
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 12,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.00975,
+      "evr_lo": 0.005250000000000001,
+      "evr_hi": 0.014750000000000003,
+      "pooled_evr": 0.00975
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 14,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0105,
+      "evr_lo": 0.006750000000000001,
+      "evr_hi": 0.01425,
+      "pooled_evr": 0.0105
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 16,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.013,
+      "evr_lo": 0.007750000000000002,
+      "evr_hi": 0.018750000000000003,
+      "pooled_evr": 0.013
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 18,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.00925,
+      "evr_lo": 0.00525,
+      "evr_hi": 0.014250000000000002,
+      "pooled_evr": 0.00925
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 20,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.008,
+      "evr_lo": 0.004250000000000001,
+      "evr_hi": 0.01225,
+      "pooled_evr": 0.008
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 24,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0125,
+      "evr_lo": 0.0085,
+      "evr_hi": 0.017,
+      "pooled_evr": 0.0125
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 32,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.04625,
+      "evr_lo": 0.0325,
+      "evr_hi": 0.06450000000000002,
+      "pooled_evr": 0.04625
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 40,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.6245,
+      "evr_lo": 0.56725,
+      "evr_hi": 0.67975,
+      "pooled_evr": 0.6245
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 48,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.67125,
+      "evr_lo": 0.6137499999999999,
+      "evr_hi": 0.7290000000000001,
+      "pooled_evr": 0.67125
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 56,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.7995,
+      "evr_lo": 0.755,
+      "evr_hi": 0.8435000000000001,
+      "pooled_evr": 0.7995
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 64,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.90575,
+      "evr_lo": 0.8877500000000003,
+      "evr_hi": 0.9245000000000001,
+      "pooled_evr": 0.90575
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 72,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.93775,
+      "evr_lo": 0.92375,
+      "evr_hi": 0.95,
+      "pooled_evr": 0.93775
+    },
+    {
+      "method": "primetime",
+      "prefix_len": 80,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.97675,
+      "evr_lo": 0.9705000000000001,
+      "evr_hi": 0.9827500000000001,
+      "pooled_evr": 0.97675
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 2,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.01,
+      "evr_lo": 0.007000000000000001,
+      "evr_hi": 0.013250000000000001,
+      "pooled_evr": 0.01
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 4,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.01025,
+      "evr_lo": 0.0055000000000000005,
+      "evr_hi": 0.01525,
+      "pooled_evr": 0.01025
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 6,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.012,
+      "evr_lo": 0.0075,
+      "evr_hi": 0.017,
+      "pooled_evr": 0.012
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 8,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.01225,
+      "evr_lo": 0.007750000000000002,
+      "evr_hi": 0.017,
+      "pooled_evr": 0.01225
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 10,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.01575,
+      "evr_lo": 0.009000000000000001,
+      "evr_hi": 0.023500000000000004,
+      "pooled_evr": 0.01575
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 12,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.0235,
+      "evr_lo": 0.013500000000000002,
+      "evr_hi": 0.036250000000000004,
+      "pooled_evr": 0.0235
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 14,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.1235,
+      "evr_lo": 0.08575000000000002,
+      "evr_hi": 0.164,
+      "pooled_evr": 0.1235
+    },
+    {
+      "method": "sweep",
+      "prefix_len": 16,
+      "n_seeds": 16,
+      "n_trials": 4000,
+      "evr": 0.84475,
+      "evr_lo": 0.8152500000000003,
+      "evr_hi": 0.8742500000000002,
+      "pooled_evr": 0.84475
+    }
+  ],
+  "reach": {
+    "0.5": {
+      "sweep": 16,
+      "cacheblitz": 18,
+      "primetime": 40
+    },
+    "0.8": {
+      "sweep": 16,
+      "cacheblitz": 18,
+      "primetime": 64
+    },
+    "0.9": {
+      "sweep": null,
+      "cacheblitz": null,
+      "primetime": 64
+    },
+    "0.95": {
+      "sweep": null,
+      "cacheblitz": null,
+      "primetime": 80
+    },
+    "0.98": {
+      "sweep": null,
+      "cacheblitz": null,
+      "primetime": null
+    },
+    "0.99": {
+      "sweep": null,
+      "cacheblitz": null,
+      "primetime": null
+    }
+  },
+  "ceiling": {
+    "sweep": {
+      "len": 16,
+      "evr": 0.84475,
+      "lo": 0.8152500000000003,
+      "hi": 0.8742500000000002
+    },
+    "cacheblitz": {
+      "len": 20,
+      "evr": 0.83575,
+      "lo": 0.80975,
+      "hi": 0.8625
+    },
+    "primetime": {
+      "len": 80,
+      "evr": 0.97675,
+      "lo": 0.9705000000000001,
+      "hi": 0.9827500000000001
+    }
+  }
+}
