@@ -1,0 +1,21 @@
+% ---- Reviewer concern F: AES trace-count sweep ----
+\begin{figure*}[t]\centering
+  \includegraphics[width=\textwidth]{aes_trace_sweep.pdf}
+  \caption{AES-128 T-table Prime+Probe partial-key recovery on the i7-6700 (16-way inclusive LLC) across 20 independent keys. (a) mean key nibbles recovered (of 16) vs traces per nibble; (b) full 16/16-nibble recovery rate; (c) recovery vs attack wall-clock time. Shaded bands are 95% confidence intervals over keys (bootstrap in (a,c); Wilson in (b)). Method order was randomized per key to control temporal drift. CacheBlitz and the naive Sweep are statistically indistinguishable and reach $\geq$14/16 nibbles at $\sim$100 traces/nibble, $\sim$3$\times$ fewer than the adapted PrimeTime pattern; all three converge by 8000 traces/nibble.}
+  \label{fig:aes-sweep}
+\end{figure*}
+
+\begin{table}[t]\centering
+\caption{AES partial-key recovery (mean nibbles of 16, [95\% CI]) vs traces per nibble, 20 independent keys.}\label{tab:aes-sweep}
+\begin{tabular}{rccc}\hline
+Traces/nibble & CacheBlitz & Sweep & PrimeTime (adapted)\\\hline
+50 & 10.35 [9.0,11.4] & 10.35 [9.1,11.5] & 2.80 [2.1,3.5]\\
+100 & 14.10 [12.3,15.3] & 14.25 [12.7,15.3] & 6.60 [5.5,7.8]\\
+200 & 14.65 [12.8,15.8] & 14.65 [13.1,15.8] & 12.95 [12.1,13.7]\\
+300 & 14.70 [12.8,15.9] & 14.65 [13.1,15.8] & 14.45 [13.6,15.2]\\
+500 & 15.05 [13.3,16.0] & 15.00 [13.3,16.0] & 14.80 [13.9,15.4]\\
+1000 & 15.15 [13.6,16.0] & 15.15 [13.7,16.0] & 15.10 [14.2,15.7]\\
+2000 & 15.25 [13.8,16.0] & 15.30 [13.9,16.0] & 15.60 [15.1,15.9]\\
+4000 & 15.25 [13.8,16.0] & 15.35 [14.1,16.0] & 15.75 [15.5,15.9]\\
+8000 & 15.25 [13.8,16.0] & 15.35 [14.1,16.0] & 16.00 [16.0,16.0]\\
+\hline\end{tabular}\end{table}

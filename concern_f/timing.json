@@ -1,0 +1,33 @@
+{
+  "methods": [
+    "sweep",
+    "cacheblitz",
+    "primetime"
+  ],
+  "model": {
+    "sweep": {
+      "T_fixed": 3.0,
+      "c_per_N": 0.000580625,
+      "median_total_8000": 7.645,
+      "per_trace_us": 2.26806640625
+    },
+    "cacheblitz": {
+      "T_fixed": 3.0,
+      "c_per_N": 0.0007381250000000002,
+      "median_total_8000": 8.905000000000001,
+      "per_trace_us": 2.883300781250001
+    },
+    "primetime": {
+      "T_fixed": 3.0,
+      "c_per_N": 0.0007756250000000001,
+      "median_total_8000": 9.205,
+      "per_trace_us": 3.02978515625
+    }
+  },
+  "estimator": "shared fixed cost (3.0s) + marginal from median of 20 measured full-budget runs",
+  "measured_median_total_8000": {
+    "sweep": 7.645,
+    "cacheblitz": 8.905000000000001,
+    "primetime": 9.205
+  }
+}
