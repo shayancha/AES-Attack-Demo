@@ -1,0 +1,236 @@
+{
+  "runs": 25,
+  "trials": 400,
+  "nlines": 16,
+  "base_seed": 30000,
+  "cb": "/CacheControl/sequences/cb_1.txt",
+  "pt": "/CacheControl/sequences/pt_1.txt",
+  "entries": [
+    {
+      "run": 0,
+      "seed": 30000,
+      "csv": "evr_data/run00.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.7325,
+      "evr_pt": 0.9475
+    },
+    {
+      "run": 1,
+      "seed": 30101,
+      "csv": "evr_data/run01.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9825,
+      "evr_pt": 1.0
+    },
+    {
+      "run": 2,
+      "seed": 30202,
+      "csv": "evr_data/run02.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.8075,
+      "evr_pt": 0.9875
+    },
+    {
+      "run": 3,
+      "seed": 30303,
+      "csv": "evr_data/run03.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9625,
+      "evr_pt": 0.9975
+    },
+    {
+      "run": 4,
+      "seed": 30404,
+      "csv": "evr_data/run04.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.905,
+      "evr_pt": 0.9975
+    },
+    {
+      "run": 5,
+      "seed": 30505,
+      "csv": "evr_data/run05.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.755,
+      "evr_pt": 0.9525
+    },
+    {
+      "run": 6,
+      "seed": 30606,
+      "csv": "evr_data/run06.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9325,
+      "evr_pt": 0.9925
+    },
+    {
+      "run": 7,
+      "seed": 30707,
+      "csv": "evr_data/run07.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9325,
+      "evr_pt": 0.9825
+    },
+    {
+      "run": 8,
+      "seed": 30808,
+      "csv": "evr_data/run08.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.8275,
+      "evr_pt": 1.0
+    },
+    {
+      "run": 9,
+      "seed": 30909,
+      "csv": "evr_data/run09.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.92,
+      "evr_pt": 0.9875
+    },
+    {
+      "run": 10,
+      "seed": 31010,
+      "csv": "evr_data/run10.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.885,
+      "evr_pt": 1.0
+    },
+    {
+      "run": 11,
+      "seed": 31111,
+      "csv": "evr_data/run11.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9625,
+      "evr_pt": 0.9875
+    },
+    {
+      "run": 12,
+      "seed": 31212,
+      "csv": "evr_data/run12.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.2775,
+      "evr_pt": 0.77
+    },
+    {
+      "run": 13,
+      "seed": 31313,
+      "csv": "evr_data/run13.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.785,
+      "evr_pt": 0.9425
+    },
+    {
+      "run": 14,
+      "seed": 31414,
+      "csv": "evr_data/run14.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9375,
+      "evr_pt": 0.99
+    },
+    {
+      "run": 15,
+      "seed": 31515,
+      "csv": "evr_data/run15.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.99,
+      "evr_pt": 0.9925
+    },
+    {
+      "run": 16,
+      "seed": 31616,
+      "csv": "evr_data/run16.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.965,
+      "evr_pt": 0.9975
+    },
+    {
+      "run": 17,
+      "seed": 31717,
+      "csv": "evr_data/run17.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9225,
+      "evr_pt": 0.9575
+    },
+    {
+      "run": 18,
+      "seed": 31818,
+      "csv": "evr_data/run18.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.7725,
+      "evr_pt": 0.9875
+    },
+    {
+      "run": 19,
+      "seed": 31919,
+      "csv": "evr_data/run19.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.74,
+      "evr_pt": 0.9975
+    },
+    {
+      "run": 20,
+      "seed": 32020,
+      "csv": "evr_data/run20.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.8375,
+      "evr_pt": 0.9875
+    },
+    {
+      "run": 21,
+      "seed": 32121,
+      "csv": "evr_data/run21.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.8675,
+      "evr_pt": 0.9775
+    },
+    {
+      "run": 22,
+      "seed": 32222,
+      "csv": "evr_data/run22.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.9675,
+      "evr_pt": 0.985
+    },
+    {
+      "run": 23,
+      "seed": 32323,
+      "csv": "evr_data/run23.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.92,
+      "evr_pt": 0.9925
+    },
+    {
+      "run": 24,
+      "seed": 32424,
+      "csv": "evr_data/run24.csv",
+      "ok": true,
+      "attempts": 1,
+      "evr_cb": 0.925,
+      "evr_pt": 0.9925
+    }
+  ],
+  "total_seconds": 2.3
+}
