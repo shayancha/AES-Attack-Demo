@@ -52,9 +52,11 @@ See **`RESULTS_concernE.md`** for the full writeup and tables.
 - The figure-(b) plateau (CacheBlitz/Sweep ~61 bits, PrimeTime 64) is a per-key
   eviction anomaly in this 20-key sample (concern F), **not** an efficiency
   difference — read efficiency from the steep rise (≤~60 bits).
-- **Not included:** detection quality / stealth (concern E's 4th item) is a
-  separate detector experiment (CC-Hunter / Cyclone); the CacheBlitz repo ships
-  both wrappers if that run is wanted next.
+- **Detection quality / stealth** (concern E's 4th item) is now included — see
+  `RESULTS_concernE_stealth.md` + `stealth.pdf/.png`. Summary: CC-Hunter detects
+  all three presets (100%, autocorr 0.90–0.99); Cyclone fires for none (0 events
+  — structurally blind to prime+probe eviction). No stealth difference between
+  CacheBlitz and the baselines. Simulator/detector-model result, not real-HPC.
 
 ## Reproduce
 
