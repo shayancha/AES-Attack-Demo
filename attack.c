@@ -92,7 +92,11 @@ static uint64_t *build_evset_array(uint64_t target_addr, int n, int thrDET, int 
 #if PREMAP_PAGES == 1
   ps_evset_premap(evict_mem);
 #endif
-  int attempt = 0, max_retry = 25;
+  // Retry budget raised from 25: under heavy external CPU contention (e.g. an
+  // unrelated core-hog), ps_evset's timing-based construction fails more often,
+  // and one failed set among the 256/run would otherwise abort the whole run.
+  // This affects only setup persistence, not the hit/miss measurement.
+  int attempt = 0, max_retry = 400;
 retry:
   if (PS_SUCCESS != ps_evset(&evsetList, (char*)target_addr, n, evict_mem,
                               HUGE_PAGES_AVAILABLE, thrDET)) {
@@ -210,16 +214,30 @@ int main(int argc, char **argv) {
   int traces_per_key_byte = (argc > 1) ? atoi(argv[1]) : 2000;
   const char *out_path    = (argc > 2) ? argv[2] : "traces.csv";
   g_prime_style            = parse_prime_style(argc > 3 ? argv[3] : NULL);
+  // Optional argv[4] = RNG seed for reproducible, guaranteed-independent runs
+  // (plaintext stream). When omitted, behaviour is unchanged: srand(time).
+  int have_seed = (argc > 4);
+  unsigned run_seed = have_seed ? (unsigned)strtoul(argv[4], NULL, 10) : 0u;
   fprintf(stderr, "Prime style: %s\n",
           g_prime_style == PRIME_SWEEP ? "sweep" :
           g_prime_style == PRIME_CACHEBLITZ ? "cacheblitz" : "primetime");
 
-  // Fixed demo key. The attacker does NOT get access to this value or to
-  // rk[]; it is only printed at the end for grading the recovered nibbles.
+  // Demo key. Default is the FIPS-197 test key; an optional argv[5] = 32 hex
+  // chars overrides it, so an outer driver can sweep independent random keys
+  // (multi-key distinguisher evaluation). The attacker does NOT get access to
+  // this value or to rk[]; it is only printed at the end for grading.
   uint8_t secret_key[16] = {
     0x2b,0x7e,0x15,0x16,0x28,0xae,0xd2,0xa6,
     0xab,0xf7,0x15,0x88,0x09,0xcf,0x4f,0x3c
   };
+  if (argc > 5) {
+    const char *kh = argv[5];
+    if (strlen(kh) != 32) { fprintf(stderr, "key must be 32 hex chars\n"); return 1; }
+    for (int b = 0; b < 16; b++) {
+      unsigned v; if (sscanf(kh + 2*b, "%2x", &v) != 1) { fprintf(stderr, "bad key hex\n"); return 1; }
+      secret_key[b] = (uint8_t)v;
+    }
+  }
 
   // Shared control block for attacker<->victim synchronization.
   victim_ctrl_t *ctrl = mmap(NULL, sizeof(*ctrl), PROT_READ|PROT_WRITE,
@@ -299,7 +317,7 @@ int main(int argc, char **argv) {
   if (!out) { perror(out_path); return 1; }
   fprintf(out, "key_byte,table,nibble,plaintext_byte,hit\n");
 
-  srand((unsigned)time(NULL));
+  srand(have_seed ? run_seed : (unsigned)time(NULL));
 
   // For each key byte, monitor all 16 candidate lines of Te_{i%4}.
   // Each Te_j line M covers table entries [16*M, 16*M+16), i.e. all s_i

@@ -1,0 +1,516 @@
+{
+  "master_seed": 20241217,
+  "n_keys": 20,
+  "traces_per_nibble": 300,
+  "presets": [
+    "sweep",
+    "primetime",
+    "cacheblitz"
+  ],
+  "expect_rows": 76801,
+  "keys": [
+    "92645913051f89ef127618fcd434453a",
+    "370dde595f72b60ef8c9bce697f1900c",
+    "dab591708fdb53bc32f95e6171f50fe0",
+    "2e09a855245ea09cdd9b9a2e83d8c9dc",
+    "879e1a06bbdeb0e71b51466fbbc35fff",
+    "7a8a2cf25ed93c2452c0bcddb96c8aa3",
+    "ca2517baaa3308a96d59128ed823bf41",
+    "8be65da309d1a41d7f0a7178dc774ebd",
+    "389b76a1c62cebeae3fd60f2b02e4396",
+    "dde75d6486121fe3906e75bbaaf8618b",
+    "14a9dcb3ac00837817eca7794078b2de",
+    "f023af8235fcdb663a20506e045a97f2",
+    "e825255defd5ed285bcdb09ea57ace4f",
+    "67932a6ff776168c12e9e9598e3713a6",
+    "22e8375b19dcf99183d8505173919082",
+    "fee7e2a516b52d65c1538a077a53b2b5",
+    "ee389398dbc0f6f238504d2dba8dd80e",
+    "ff769e7c34e826f18fce18c03007d68e",
+    "d2971764976003e425fc4a403e4919d9",
+    "50723d41a512c51c2d7060c752382202"
+  ],
+  "runs": [
+    {
+      "key_idx": 0,
+      "key": "92645913051f89ef127618fcd434453a",
+      "preset": "sweep",
+      "csv": "mk_data/k00_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 0,
+      "key": "92645913051f89ef127618fcd434453a",
+      "preset": "primetime",
+      "csv": "mk_data/k00_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 0,
+      "key": "92645913051f89ef127618fcd434453a",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k00_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 1,
+      "key": "370dde595f72b60ef8c9bce697f1900c",
+      "preset": "sweep",
+      "csv": "mk_data/k01_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 1,
+      "key": "370dde595f72b60ef8c9bce697f1900c",
+      "preset": "primetime",
+      "csv": "mk_data/k01_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 1,
+      "key": "370dde595f72b60ef8c9bce697f1900c",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k01_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 2,
+      "key": "dab591708fdb53bc32f95e6171f50fe0",
+      "preset": "sweep",
+      "csv": "mk_data/k02_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 2,
+      "key": "dab591708fdb53bc32f95e6171f50fe0",
+      "preset": "primetime",
+      "csv": "mk_data/k02_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 2,
+      "key": "dab591708fdb53bc32f95e6171f50fe0",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k02_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 3,
+      "key": "2e09a855245ea09cdd9b9a2e83d8c9dc",
+      "preset": "sweep",
+      "csv": "mk_data/k03_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 3,
+      "key": "2e09a855245ea09cdd9b9a2e83d8c9dc",
+      "preset": "primetime",
+      "csv": "mk_data/k03_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 3,
+      "key": "2e09a855245ea09cdd9b9a2e83d8c9dc",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k03_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 4,
+      "key": "879e1a06bbdeb0e71b51466fbbc35fff",
+      "preset": "sweep",
+      "csv": "mk_data/k04_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 4,
+      "key": "879e1a06bbdeb0e71b51466fbbc35fff",
+      "preset": "primetime",
+      "csv": "mk_data/k04_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 4,
+      "key": "879e1a06bbdeb0e71b51466fbbc35fff",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k04_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 5,
+      "key": "7a8a2cf25ed93c2452c0bcddb96c8aa3",
+      "preset": "sweep",
+      "csv": "mk_data/k05_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 5,
+      "key": "7a8a2cf25ed93c2452c0bcddb96c8aa3",
+      "preset": "primetime",
+      "csv": "mk_data/k05_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 5,
+      "key": "7a8a2cf25ed93c2452c0bcddb96c8aa3",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k05_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 6,
+      "key": "ca2517baaa3308a96d59128ed823bf41",
+      "preset": "sweep",
+      "csv": "mk_data/k06_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 6,
+      "key": "ca2517baaa3308a96d59128ed823bf41",
+      "preset": "primetime",
+      "csv": "mk_data/k06_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 6,
+      "key": "ca2517baaa3308a96d59128ed823bf41",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k06_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 7,
+      "key": "8be65da309d1a41d7f0a7178dc774ebd",
+      "preset": "sweep",
+      "csv": "mk_data/k07_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 7,
+      "key": "8be65da309d1a41d7f0a7178dc774ebd",
+      "preset": "primetime",
+      "csv": "mk_data/k07_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 7,
+      "key": "8be65da309d1a41d7f0a7178dc774ebd",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k07_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 8,
+      "key": "389b76a1c62cebeae3fd60f2b02e4396",
+      "preset": "sweep",
+      "csv": "mk_data/k08_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 8,
+      "key": "389b76a1c62cebeae3fd60f2b02e4396",
+      "preset": "primetime",
+      "csv": "mk_data/k08_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 8,
+      "key": "389b76a1c62cebeae3fd60f2b02e4396",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k08_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 9,
+      "key": "dde75d6486121fe3906e75bbaaf8618b",
+      "preset": "sweep",
+      "csv": "mk_data/k09_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 9,
+      "key": "dde75d6486121fe3906e75bbaaf8618b",
+      "preset": "primetime",
+      "csv": "mk_data/k09_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 9,
+      "key": "dde75d6486121fe3906e75bbaaf8618b",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k09_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 10,
+      "key": "14a9dcb3ac00837817eca7794078b2de",
+      "preset": "sweep",
+      "csv": "mk_data/k10_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 10,
+      "key": "14a9dcb3ac00837817eca7794078b2de",
+      "preset": "primetime",
+      "csv": "mk_data/k10_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 10,
+      "key": "14a9dcb3ac00837817eca7794078b2de",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k10_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 11,
+      "key": "f023af8235fcdb663a20506e045a97f2",
+      "preset": "sweep",
+      "csv": "mk_data/k11_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 11,
+      "key": "f023af8235fcdb663a20506e045a97f2",
+      "preset": "primetime",
+      "csv": "mk_data/k11_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 11,
+      "key": "f023af8235fcdb663a20506e045a97f2",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k11_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 12,
+      "key": "e825255defd5ed285bcdb09ea57ace4f",
+      "preset": "sweep",
+      "csv": "mk_data/k12_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 12,
+      "key": "e825255defd5ed285bcdb09ea57ace4f",
+      "preset": "primetime",
+      "csv": "mk_data/k12_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 12,
+      "key": "e825255defd5ed285bcdb09ea57ace4f",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k12_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 13,
+      "key": "67932a6ff776168c12e9e9598e3713a6",
+      "preset": "sweep",
+      "csv": "mk_data/k13_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 13,
+      "key": "67932a6ff776168c12e9e9598e3713a6",
+      "preset": "primetime",
+      "csv": "mk_data/k13_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 13,
+      "key": "67932a6ff776168c12e9e9598e3713a6",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k13_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 14,
+      "key": "22e8375b19dcf99183d8505173919082",
+      "preset": "sweep",
+      "csv": "mk_data/k14_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 14,
+      "key": "22e8375b19dcf99183d8505173919082",
+      "preset": "primetime",
+      "csv": "mk_data/k14_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 14,
+      "key": "22e8375b19dcf99183d8505173919082",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k14_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 15,
+      "key": "fee7e2a516b52d65c1538a077a53b2b5",
+      "preset": "sweep",
+      "csv": "mk_data/k15_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 15,
+      "key": "fee7e2a516b52d65c1538a077a53b2b5",
+      "preset": "primetime",
+      "csv": "mk_data/k15_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 15,
+      "key": "fee7e2a516b52d65c1538a077a53b2b5",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k15_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 16,
+      "key": "ee389398dbc0f6f238504d2dba8dd80e",
+      "preset": "sweep",
+      "csv": "mk_data/k16_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 16,
+      "key": "ee389398dbc0f6f238504d2dba8dd80e",
+      "preset": "primetime",
+      "csv": "mk_data/k16_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 16,
+      "key": "ee389398dbc0f6f238504d2dba8dd80e",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k16_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 17,
+      "key": "ff769e7c34e826f18fce18c03007d68e",
+      "preset": "sweep",
+      "csv": "mk_data/k17_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 17,
+      "key": "ff769e7c34e826f18fce18c03007d68e",
+      "preset": "primetime",
+      "csv": "mk_data/k17_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 17,
+      "key": "ff769e7c34e826f18fce18c03007d68e",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k17_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 18,
+      "key": "d2971764976003e425fc4a403e4919d9",
+      "preset": "sweep",
+      "csv": "mk_data/k18_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 18,
+      "key": "d2971764976003e425fc4a403e4919d9",
+      "preset": "primetime",
+      "csv": "mk_data/k18_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 18,
+      "key": "d2971764976003e425fc4a403e4919d9",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k18_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 19,
+      "key": "50723d41a512c51c2d7060c752382202",
+      "preset": "sweep",
+      "csv": "mk_data/k19_sweep.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 19,
+      "key": "50723d41a512c51c2d7060c752382202",
+      "preset": "primetime",
+      "csv": "mk_data/k19_primetime.csv",
+      "ok": true,
+      "attempts": 1
+    },
+    {
+      "key_idx": 19,
+      "key": "50723d41a512c51c2d7060c752382202",
+      "preset": "cacheblitz",
+      "csv": "mk_data/k19_cacheblitz.csv",
+      "ok": true,
+      "attempts": 1
+    }
+  ],
+  "total_seconds": 222.3
+}

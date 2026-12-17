@@ -1,0 +1,462 @@
+{
+  "meta": {
+    "master_seed": 20241217,
+    "n_keys": 20,
+    "traces_per_nibble": 300
+  },
+  "summary": {
+    "sweep": {
+      "overall_hr": {
+        "mean": 0.9417408854166667,
+        "std": 0.011324699479083681,
+        "min": 0.9300911458333333,
+        "max": 0.973359375
+      },
+      "nibbles": {
+        "mean": 15.3,
+        "std": 2.12367605815953,
+        "min": 8,
+        "max": 16
+      },
+      "margin_mean_pp": {
+        "mean": 5.88857649736074,
+        "std": 1.0329543224700046,
+        "min": 2.8385115924230937,
+        "max": 6.761886138815891
+      },
+      "winning_margin_pp": {
+        "mean": 3.634954297179122,
+        "std": 0.6929944283434912
+      },
+      "per_byte_gap_pp": {
+        "min": 0.0,
+        "max": 12.395541596271809
+      },
+      "per_key": [
+        {
+          "key_idx": 0,
+          "overall_hr": 0.9383333333333334,
+          "nibbles": 16,
+          "margin_mean": 0.06202679763530354
+        },
+        {
+          "key_idx": 1,
+          "overall_hr": 0.9503255208333333,
+          "nibbles": 16,
+          "margin_mean": 0.05294892719456262
+        },
+        {
+          "key_idx": 2,
+          "overall_hr": 0.9300911458333333,
+          "nibbles": 16,
+          "margin_mean": 0.06521563384155796
+        },
+        {
+          "key_idx": 3,
+          "overall_hr": 0.932890625,
+          "nibbles": 16,
+          "margin_mean": 0.06374124056482675
+        },
+        {
+          "key_idx": 4,
+          "overall_hr": 0.9333203125,
+          "nibbles": 16,
+          "margin_mean": 0.06761886138815891
+        },
+        {
+          "key_idx": 5,
+          "overall_hr": 0.9328255208333334,
+          "nibbles": 16,
+          "margin_mean": 0.0628306142832635
+        },
+        {
+          "key_idx": 6,
+          "overall_hr": 0.9388932291666666,
+          "nibbles": 16,
+          "margin_mean": 0.06063758326424827
+        },
+        {
+          "key_idx": 7,
+          "overall_hr": 0.973359375,
+          "nibbles": 10,
+          "margin_mean": 0.028385115924230937
+        },
+        {
+          "key_idx": 8,
+          "overall_hr": 0.9333854166666666,
+          "nibbles": 16,
+          "margin_mean": 0.06628457265248247
+        },
+        {
+          "key_idx": 9,
+          "overall_hr": 0.9397786458333334,
+          "nibbles": 16,
+          "margin_mean": 0.06424125665617104
+        },
+        {
+          "key_idx": 10,
+          "overall_hr": 0.94609375,
+          "nibbles": 16,
+          "margin_mean": 0.057444374298371105
+        },
+        {
+          "key_idx": 11,
+          "overall_hr": 0.93671875,
+          "nibbles": 16,
+          "margin_mean": 0.06194235523187562
+        },
+        {
+          "key_idx": 12,
+          "overall_hr": 0.9400911458333333,
+          "nibbles": 16,
+          "margin_mean": 0.06391164554041581
+        },
+        {
+          "key_idx": 13,
+          "overall_hr": 0.9454557291666666,
+          "nibbles": 16,
+          "margin_mean": 0.058090370198856524
+        },
+        {
+          "key_idx": 14,
+          "overall_hr": 0.97109375,
+          "nibbles": 8,
+          "margin_mean": 0.030831850909098138
+        },
+        {
+          "key_idx": 15,
+          "overall_hr": 0.9366536458333333,
+          "nibbles": 16,
+          "margin_mean": 0.06407768517983922
+        },
+        {
+          "key_idx": 16,
+          "overall_hr": 0.9355859375,
+          "nibbles": 16,
+          "margin_mean": 0.06405027248171848
+        },
+        {
+          "key_idx": 17,
+          "overall_hr": 0.944765625,
+          "nibbles": 16,
+          "margin_mean": 0.058826914406604404
+        },
+        {
+          "key_idx": 18,
+          "overall_hr": 0.9361848958333333,
+          "nibbles": 16,
+          "margin_mean": 0.06506867532463129
+        },
+        {
+          "key_idx": 19,
+          "overall_hr": 0.9389713541666667,
+          "nibbles": 16,
+          "margin_mean": 0.05954055249593128
+        }
+      ],
+      "n_keys": 20
+    },
+    "primetime": {
+      "overall_hr": {
+        "mean": 0.9721321614583334,
+        "std": 0.015340452048261259,
+        "min": 0.9322265625,
+        "max": 0.9836328125
+      },
+      "nibbles": {
+        "mean": 14.45,
+        "std": 1.3219304066402284,
+        "min": 11,
+        "max": 16
+      },
+      "margin_mean_pp": {
+        "mean": 1.9215263075621474,
+        "std": 0.12585280597929122,
+        "min": 1.7086066221004503,
+        "max": 2.1842927977272506
+      },
+      "winning_margin_pp": {
+        "mean": 0.4267099942980661,
+        "std": 0.3223781044736085
+      },
+      "per_byte_gap_pp": {
+        "min": -6.03365126996035,
+        "max": 9.906462585034015
+      },
+      "per_key": [
+        {
+          "key_idx": 0,
+          "overall_hr": 0.9705338541666667,
+          "nibbles": 14,
+          "margin_mean": 0.019665228188563186
+        },
+        {
+          "key_idx": 1,
+          "overall_hr": 0.9815104166666667,
+          "nibbles": 13,
+          "margin_mean": 0.017912175004662446
+        },
+        {
+          "key_idx": 2,
+          "overall_hr": 0.9770572916666667,
+          "nibbles": 15,
+          "margin_mean": 0.019329385429542496
+        },
+        {
+          "key_idx": 3,
+          "overall_hr": 0.9836197916666667,
+          "nibbles": 16,
+          "margin_mean": 0.017465888967731456
+        },
+        {
+          "key_idx": 4,
+          "overall_hr": 0.9836328125,
+          "nibbles": 15,
+          "margin_mean": 0.017452864966797522
+        },
+        {
+          "key_idx": 5,
+          "overall_hr": 0.9816015625,
+          "nibbles": 15,
+          "margin_mean": 0.019572796375274856
+        },
+        {
+          "key_idx": 6,
+          "overall_hr": 0.9771875,
+          "nibbles": 16,
+          "margin_mean": 0.02120702840588498
+        },
+        {
+          "key_idx": 7,
+          "overall_hr": 0.9779947916666667,
+          "nibbles": 15,
+          "margin_mean": 0.019909472261029147
+        },
+        {
+          "key_idx": 8,
+          "overall_hr": 0.9779296875,
+          "nibbles": 15,
+          "margin_mean": 0.02039321784497585
+        },
+        {
+          "key_idx": 9,
+          "overall_hr": 0.9819010416666667,
+          "nibbles": 16,
+          "margin_mean": 0.0192783384101552
+        },
+        {
+          "key_idx": 10,
+          "overall_hr": 0.9819791666666666,
+          "nibbles": 16,
+          "margin_mean": 0.019228791891963325
+        },
+        {
+          "key_idx": 11,
+          "overall_hr": 0.9705208333333334,
+          "nibbles": 14,
+          "margin_mean": 0.019730051713896912
+        },
+        {
+          "key_idx": 12,
+          "overall_hr": 0.9683333333333334,
+          "nibbles": 14,
+          "margin_mean": 0.017329927706945907
+        },
+        {
+          "key_idx": 13,
+          "overall_hr": 0.9813802083333333,
+          "nibbles": 15,
+          "margin_mean": 0.019798032764778407
+        },
+        {
+          "key_idx": 14,
+          "overall_hr": 0.9472395833333334,
+          "nibbles": 12,
+          "margin_mean": 0.021842927977272504
+        },
+        {
+          "key_idx": 15,
+          "overall_hr": 0.9322265625,
+          "nibbles": 13,
+          "margin_mean": 0.018894015302802963
+        },
+        {
+          "key_idx": 16,
+          "overall_hr": 0.9690104166666667,
+          "nibbles": 14,
+          "margin_mean": 0.020499162038077445
+        },
+        {
+          "key_idx": 17,
+          "overall_hr": 0.9821744791666667,
+          "nibbles": 15,
+          "margin_mean": 0.018957098905415623
+        },
+        {
+          "key_idx": 18,
+          "overall_hr": 0.9823828125,
+          "nibbles": 15,
+          "margin_mean": 0.01875279113565473
+        },
+        {
+          "key_idx": 19,
+          "overall_hr": 0.9344270833333334,
+          "nibbles": 11,
+          "margin_mean": 0.017086066221004503
+        }
+      ],
+      "n_keys": 20
+    },
+    "cacheblitz": {
+      "overall_hr": {
+        "mean": 0.936263671875,
+        "std": 0.01329993737061811,
+        "min": 0.8968359375,
+        "max": 0.9675260416666667
+      },
+      "nibbles": {
+        "mean": 15.5,
+        "std": 1.5652475842498528,
+        "min": 9,
+        "max": 16
+      },
+      "margin_mean_pp": {
+        "mean": 5.999915831554572,
+        "std": 0.6161442469540062,
+        "min": 3.463500385162019,
+        "max": 6.510686302432184
+      },
+      "winning_margin_pp": {
+        "mean": 3.6640797784669936,
+        "std": 0.458673462833862
+      },
+      "per_byte_gap_pp": {
+        "min": -4.548330960291091,
+        "max": 13.765928906773972
+      },
+      "per_key": [
+        {
+          "key_idx": 0,
+          "overall_hr": 0.9343359375,
+          "nibbles": 16,
+          "margin_mean": 0.06091389992332198
+        },
+        {
+          "key_idx": 1,
+          "overall_hr": 0.9416536458333333,
+          "nibbles": 16,
+          "margin_mean": 0.062249090039140774
+        },
+        {
+          "key_idx": 2,
+          "overall_hr": 0.9352604166666667,
+          "nibbles": 16,
+          "margin_mean": 0.06398494685696994
+        },
+        {
+          "key_idx": 3,
+          "overall_hr": 0.9382161458333333,
+          "nibbles": 16,
+          "margin_mean": 0.06226684837751587
+        },
+        {
+          "key_idx": 4,
+          "overall_hr": 0.9390625,
+          "nibbles": 16,
+          "margin_mean": 0.06510686302432184
+        },
+        {
+          "key_idx": 5,
+          "overall_hr": 0.9368489583333334,
+          "nibbles": 16,
+          "margin_mean": 0.060308694003444685
+        },
+        {
+          "key_idx": 6,
+          "overall_hr": 0.9402213541666666,
+          "nibbles": 16,
+          "margin_mean": 0.063782487919844
+        },
+        {
+          "key_idx": 7,
+          "overall_hr": 0.9404427083333333,
+          "nibbles": 16,
+          "margin_mean": 0.06068488051549753
+        },
+        {
+          "key_idx": 8,
+          "overall_hr": 0.9404817708333333,
+          "nibbles": 16,
+          "margin_mean": 0.0632769018407213
+        },
+        {
+          "key_idx": 9,
+          "overall_hr": 0.9433723958333333,
+          "nibbles": 16,
+          "margin_mean": 0.06043681080547589
+        },
+        {
+          "key_idx": 10,
+          "overall_hr": 0.9675260416666667,
+          "nibbles": 9,
+          "margin_mean": 0.03463500385162019
+        },
+        {
+          "key_idx": 11,
+          "overall_hr": 0.9080208333333334,
+          "nibbles": 15,
+          "margin_mean": 0.056325149613434274
+        },
+        {
+          "key_idx": 12,
+          "overall_hr": 0.9404427083333333,
+          "nibbles": 16,
+          "margin_mean": 0.05966372018589904
+        },
+        {
+          "key_idx": 13,
+          "overall_hr": 0.9377473958333333,
+          "nibbles": 16,
+          "margin_mean": 0.061769174944811586
+        },
+        {
+          "key_idx": 14,
+          "overall_hr": 0.9417317708333334,
+          "nibbles": 16,
+          "margin_mean": 0.05830472191694458
+        },
+        {
+          "key_idx": 15,
+          "overall_hr": 0.8968359375,
+          "nibbles": 14,
+          "margin_mean": 0.05981670703993917
+        },
+        {
+          "key_idx": 16,
+          "overall_hr": 0.936953125,
+          "nibbles": 16,
+          "margin_mean": 0.06273472195814465
+        },
+        {
+          "key_idx": 17,
+          "overall_hr": 0.9376953125,
+          "nibbles": 16,
+          "margin_mean": 0.062364434623740334
+        },
+        {
+          "key_idx": 18,
+          "overall_hr": 0.9337109375,
+          "nibbles": 16,
+          "margin_mean": 0.05936656016425773
+        },
+        {
+          "key_idx": 19,
+          "overall_hr": 0.9347135416666666,
+          "nibbles": 16,
+          "margin_mean": 0.06199154870586915
+        }
+      ],
+      "n_keys": 20
+    }
+  }
+}
